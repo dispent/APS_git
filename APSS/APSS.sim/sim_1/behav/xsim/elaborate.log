@@ -1,15 +1,29 @@
 Vivado Simulator v2026.1
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot lab_01_tb_fulladder_behav xil_defaultlib.lab_01_tb_fulladder xil_defaultlib.glbl -log elaborate.log 
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot lab_02_tb_alu_behav xil_defaultlib.lab_02_tb_alu xil_defaultlib.glbl -log elaborate.log 
 INFO: [XSIM 43-3493] Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:104]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:114]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:140]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:149]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:158]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:168]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:187]
+WARNING: [VRFC 10-3597] non-void function 'randomize' called as a task without void casting [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_02_tb_alu.sv:188]
 Completed static elaboration
 Starting simulation data flow analysis
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.alu_opcodes_pkg
+Compiling package std.std
 Compiling module xil_defaultlib.fulladder
-Compiling module xil_defaultlib.lab_01_tb_fulladder
+Compiling module xil_defaultlib.fulladder4
+Compiling module xil_defaultlib.fulladder32
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.alu_ref_default
+Compiling module xil_defaultlib.lab_02_tb_alu
 Compiling module xil_defaultlib.glbl
-Built simulation snapshot lab_01_tb_fulladder_behav
+Built simulation snapshot lab_02_tb_alu_behav

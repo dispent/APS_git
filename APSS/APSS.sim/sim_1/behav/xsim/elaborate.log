@@ -8,11 +8,4 @@ Pass Through NonSizing Optimizer
 WARNING: [VRFC 10-3705] select index 32 into 'rf_mem' is out of bounds [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_03_tb_register_file.sv:72]
 WARNING: [VRFC 10-3705] select index 32 into 'rf_mem' is out of bounds [C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_03_tb_register_file.sv:73]
 Completed static elaboration
-Starting simulation data flow analysis
-Completed simulation data flow analysis
-Time Resolution for simulation is 1ps
-Compiling module xil_defaultlib.register_file
-Compiling module xil_defaultlib.register_file_ref
-Compiling module xil_defaultlib.lab_03_tb_register_file
-Compiling module xil_defaultlib.glbl
-Built simulation snapshot lab_03_tb_register_file_behav
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel

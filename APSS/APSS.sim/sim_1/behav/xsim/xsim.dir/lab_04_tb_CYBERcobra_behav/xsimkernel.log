@@ -1,0 +1,4 @@
+Running: xsim.dir/lab_04_tb_CYBERcobra_behav/xsimk.exe -simmode gui -wdb lab_04_tb_CYBERcobra_behav.wdb -simrunnum 0 -socket 64156
+Design successfully loaded
+Design Loading Memory Usage: 16868 KB (Peak: 16868 KB)
+Design Loading CPU Usage: 109 ms

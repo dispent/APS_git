@@ -1,2 +1,6 @@
 Time resolution is 1 ps
 Test has been started
+
+The test is over.
+See the internal signals of the CYBERcobra on the waveform
+$finish called at time : 325 ns : File "C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_04_tb_CYBERcobra.sv" Line 32

@@ -41,4 +41,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log nexys_alu.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source nexys_alu.tcl
+EAStep vivado -log nexys_CYBERcobra.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source nexys_CYBERcobra.tcl

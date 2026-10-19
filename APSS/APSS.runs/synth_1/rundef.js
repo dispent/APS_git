@@ -24,7 +24,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log nexys_alu.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source nexys_alu.tcl" );
+         "-log nexys_CYBERcobra.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source nexys_CYBERcobra.tcl" );
 
 
 

@@ -1,6 +1,11 @@
 Time resolution is 1 ps
 Test has been started
+sw_i = 4 | OUT = 1 (Expected: 1)
+sw_i = 6 | OUT = 0 (Expected: 0)
+sw_i = 8 | OUT = 1 (Expected: 1)
+sw_i = 0 | OUT = 0 (Expected: 0)
+sw_i = 15 | OUT = 0 (Expected: 0)
+sw_i = 16 | OUT = 1 (Expected: 1)
 
 The test is over.
-See the internal signals of the CYBERcobra on the waveform
-$finish called at time : 325 ns : File "C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_04_tb_CYBERcobra.sv" Line 32
+$finish called at time : 715 ns : File "C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_04_tb_CYBERcobra.sv" Line 72

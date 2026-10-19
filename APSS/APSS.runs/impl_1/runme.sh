@@ -43,6 +43,6 @@ EAStep()
 
 # pre-commands:
 /bin/touch .write_bitstream.begin.rst
-EAStep vivado -log nexys_alu.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source nexys_alu.tcl -notrace
+EAStep vivado -log nexys_CYBERcobra.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source nexys_CYBERcobra.tcl -notrace
 
 

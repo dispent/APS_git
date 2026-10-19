@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Oct  7 09:45:11 2026
+# Process ID         : 36880
+# Current directory  : C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.runs/impl_1
+# Command line       : vivado.exe -log nexys_rf_riscv.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source nexys_rf_riscv.tcl -notrace
+# Log file           : C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.runs/impl_1/nexys_rf_riscv.vdi
+# Journal file       : C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-UQ8BA2Q
+# Platform           : Windows 10
+# Operating System   : 19045
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33966 MB
+# Swap memory        : 9196 MB
+# Total Virtual      : 43162 MB
+# Available Virtual  : 9648 MB
+#-----------------------------------------------------------
+source nexys_rf_riscv.tcl -notrace

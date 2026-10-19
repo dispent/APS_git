@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="lab_04_tb_CYBERcobra_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="alu_opcodes_pkg" />
+            <top_module name="glbl" />
+            <top_module name="lab_04_tb_CYBERcobra" />
+            <top_module name="memory_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="299.856 ns"></ZoomStartTime>
+      <ZoomEndTime time="409.173 ns"></ZoomEndTime>
+      <Cursor1Time time="180.200 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="121"></NameColumnWidth>
+      <ValueColumnWidth column_width="70"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/OUT" type="array">
+      <obj_property name="ElementShortName">OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/sw_i" type="array">
+      <obj_property name="ElementShortName">sw_i[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sw_i[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/J" type="logic">
+      <obj_property name="ElementShortName">J</obj_property>
+      <obj_property name="ObjectShortName">J</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/B" type="logic">
+      <obj_property name="ElementShortName">B</obj_property>
+      <obj_property name="ObjectShortName">B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/WS" type="array">
+      <obj_property name="ElementShortName">WS[1:0]</obj_property>
+      <obj_property name="ObjectShortName">WS[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/ALUop" type="array">
+      <obj_property name="ElementShortName">ALUop[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUop[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/RA1" type="array">
+      <obj_property name="ElementShortName">RA1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">RA1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/RA2" type="array">
+      <obj_property name="ElementShortName">RA2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">RA2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/offset" type="array">
+      <obj_property name="ElementShortName">offset[7:0]</obj_property>
+      <obj_property name="ObjectShortName">offset[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/WA" type="array">
+      <obj_property name="ElementShortName">WA[4:0]</obj_property>
+      <obj_property name="ObjectShortName">WA[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/RF_const" type="array">
+      <obj_property name="ElementShortName">RF_const[22:0]</obj_property>
+      <obj_property name="ObjectShortName">RF_const[22:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/pc_reg" type="array">
+      <obj_property name="ElementShortName">pc_reg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_reg[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/pc_next" type="array">
+      <obj_property name="ElementShortName">pc_next[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_next[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/pc_adder_b" type="array">
+      <obj_property name="ElementShortName">pc_adder_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_adder_b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/instr" type="array">
+      <obj_property name="ElementShortName">instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/alu_res" type="array">
+      <obj_property name="ElementShortName">alu_res[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_res[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/alu_flag" type="logic">
+      <obj_property name="ElementShortName">alu_flag</obj_property>
+      <obj_property name="ObjectShortName">alu_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/WE" type="logic">
+      <obj_property name="ElementShortName">WE</obj_property>
+      <obj_property name="ObjectShortName">WE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/WD" type="array">
+      <obj_property name="ElementShortName">WD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/RD1" type="array">
+      <obj_property name="ElementShortName">RD1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/RD2" type="array">
+      <obj_property name="ElementShortName">RD2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/en" type="logic">
+      <obj_property name="ElementShortName">en</obj_property>
+      <obj_property name="ObjectShortName">en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/offset_ext" type="array">
+      <obj_property name="ElementShortName">offset_ext[31:0]</obj_property>
+      <obj_property name="ObjectShortName">offset_ext[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_04_tb_CYBERcobra/DUT/const_ext" type="array">
+      <obj_property name="ElementShortName">const_ext[31:0]</obj_property>
+      <obj_property name="ObjectShortName">const_ext[31:0]</obj_property>
+   </wvobject>
+</wave_config>

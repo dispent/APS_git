@@ -4,6 +4,7 @@ module register_file(
   input  logic        clk_i,
   input  logic        write_enable_i,
 
+   
   input  logic [ 4:0] write_addr_i,
   input  logic [ 4:0] read_addr1_i,
   input  logic [ 4:0] read_addr2_i,

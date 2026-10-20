@@ -93,7 +93,7 @@ always_comb begin
                 3'b111: alu_op_o = ALU_AND;
         
                 3'b001: begin
-                if (funct7 == 7'b0000000) alu_op_o = ALU_SRL;
+                if (funct7 == 7'b0000000) alu_op_o = ALU_SLL;
                 else begin
                     illegal_instr_o = 1'b1;
                     gpr_we_o = 1'b0;

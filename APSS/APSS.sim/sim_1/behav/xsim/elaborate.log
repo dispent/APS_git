@@ -6,4 +6,21 @@ INFO: [XSIM 43-3493] Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
 Completed static elaboration
-INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.decoder_pkg
+Compiling package xil_defaultlib.alu_opcodes_pkg
+Compiling package xil_defaultlib.csr_pkg
+Compiling package std.std
+Compiling module xil_defaultlib.decoder
+Compiling module xil_defaultlib.csr_we_table
+Compiling module xil_defaultlib.mem_req_table
+Compiling module xil_defaultlib.mem_we_table
+Compiling module xil_defaultlib.gpr_we_table
+Compiling module xil_defaultlib.branch_table
+Compiling module xil_defaultlib.jalr_table
+Compiling module xil_defaultlib.decoder_ref
+Compiling module xil_defaultlib.lab_05_tb_decoder
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot lab_05_tb_decoder_behav

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="lab_05_tb_decoder_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="alu_opcodes_pkg" />
+            <top_module name="csr_pkg" />
+            <top_module name="decoder_pkg" />
+            <top_module name="glbl" />
+            <top_module name="lab_05_tb_decoder" />
+            <top_module name="std" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="259.670 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,128.671 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="121"></NameColumnWidth>
+      <ValueColumnWidth column_width="62"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="53" />
+   <wvobject fp_name="/lab_05_tb_decoder/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/fetched_instr_i" type="array">
+      <obj_property name="ElementShortName">fetched_instr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetched_instr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/err_count" type="array">
+      <obj_property name="ElementShortName">err_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">err_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/opcode_array" type="array">
+      <obj_property name="ElementShortName">opcode_array[0:10][4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_array[0:10][4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/valid_codes" type="array">
+      <obj_property name="ElementShortName">valid_codes[0:43][14:0]</obj_property>
+      <obj_property name="ObjectShortName">valid_codes[0:43][14:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/invalid_codes" type="array">
+      <obj_property name="ElementShortName">invalid_codes[0:37][14:0]</obj_property>
+      <obj_property name="ObjectShortName">invalid_codes[0:37][14:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/test_paused_by_errs" type="logic">
+      <obj_property name="ElementShortName">test_paused_by_errs</obj_property>
+      <obj_property name="ObjectShortName">test_paused_by_errs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/a_sel_o" type="array">
+      <obj_property name="ElementShortName">a_sel_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">a_sel_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/b_sel_o" type="array">
+      <obj_property name="ElementShortName">b_sel_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">b_sel_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/alu_op_o" type="array">
+      <obj_property name="ElementShortName">alu_op_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op_o[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/csr_op_o" type="array">
+      <obj_property name="ElementShortName">csr_op_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_op_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/csr_we_o" type="logic">
+      <obj_property name="ElementShortName">csr_we_o</obj_property>
+      <obj_property name="ObjectShortName">csr_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_req_o" type="logic">
+      <obj_property name="ElementShortName">mem_req_o</obj_property>
+      <obj_property name="ObjectShortName">mem_req_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_we_o" type="logic">
+      <obj_property name="ElementShortName">mem_we_o</obj_property>
+      <obj_property name="ObjectShortName">mem_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_size_o" type="array">
+      <obj_property name="ElementShortName">mem_size_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_size_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/gpr_we_o" type="logic">
+      <obj_property name="ElementShortName">gpr_we_o</obj_property>
+      <obj_property name="ObjectShortName">gpr_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/wb_sel_o" type="array">
+      <obj_property name="ElementShortName">wb_sel_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_sel_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/illegal_instr_o" type="logic">
+      <obj_property name="ElementShortName">illegal_instr_o</obj_property>
+      <obj_property name="ObjectShortName">illegal_instr_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/branch_o" type="logic">
+      <obj_property name="ElementShortName">branch_o</obj_property>
+      <obj_property name="ObjectShortName">branch_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/jal_o" type="logic">
+      <obj_property name="ElementShortName">jal_o</obj_property>
+      <obj_property name="ObjectShortName">jal_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/jalr_o" type="logic">
+      <obj_property name="ElementShortName">jalr_o</obj_property>
+      <obj_property name="ObjectShortName">jalr_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mret_o" type="logic">
+      <obj_property name="ElementShortName">mret_o</obj_property>
+      <obj_property name="ObjectShortName">mret_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_a_sel_o" type="array">
+      <obj_property name="ElementShortName">grm_a_sel_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_a_sel_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_b_sel_o" type="array">
+      <obj_property name="ElementShortName">grm_b_sel_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_b_sel_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_alu_op_o" type="array">
+      <obj_property name="ElementShortName">grm_alu_op_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_alu_op_o[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_csr_op_o" type="array">
+      <obj_property name="ElementShortName">grm_csr_op_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_csr_op_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_csr_we_o" type="logic">
+      <obj_property name="ElementShortName">grm_csr_we_o</obj_property>
+      <obj_property name="ObjectShortName">grm_csr_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_mem_req_o" type="logic">
+      <obj_property name="ElementShortName">grm_mem_req_o</obj_property>
+      <obj_property name="ObjectShortName">grm_mem_req_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_mem_we_o" type="logic">
+      <obj_property name="ElementShortName">grm_mem_we_o</obj_property>
+      <obj_property name="ObjectShortName">grm_mem_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_mem_size_o" type="array">
+      <obj_property name="ElementShortName">grm_mem_size_o[2:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_mem_size_o[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_gpr_we_o" type="logic">
+      <obj_property name="ElementShortName">grm_gpr_we_o</obj_property>
+      <obj_property name="ObjectShortName">grm_gpr_we_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_wb_sel_o" type="array">
+      <obj_property name="ElementShortName">grm_wb_sel_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">grm_wb_sel_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_illegal_instr_o" type="logic">
+      <obj_property name="ElementShortName">grm_illegal_instr_o</obj_property>
+      <obj_property name="ObjectShortName">grm_illegal_instr_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_branch_o" type="logic">
+      <obj_property name="ElementShortName">grm_branch_o</obj_property>
+      <obj_property name="ObjectShortName">grm_branch_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_jal_o" type="logic">
+      <obj_property name="ElementShortName">grm_jal_o</obj_property>
+      <obj_property name="ObjectShortName">grm_jal_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_jalr_o" type="logic">
+      <obj_property name="ElementShortName">grm_jalr_o</obj_property>
+      <obj_property name="ObjectShortName">grm_jalr_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/grm_mret_o" type="logic">
+      <obj_property name="ElementShortName">grm_mret_o</obj_property>
+      <obj_property name="ObjectShortName">grm_mret_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/opcode" type="array">
+      <obj_property name="ElementShortName">opcode[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/func3" type="array">
+      <obj_property name="ElementShortName">func3[2:0]</obj_property>
+      <obj_property name="ObjectShortName">func3[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/a_sel_check" type="logic">
+      <obj_property name="ElementShortName">a_sel_check</obj_property>
+      <obj_property name="ObjectShortName">a_sel_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/b_sel_check" type="logic">
+      <obj_property name="ElementShortName">b_sel_check</obj_property>
+      <obj_property name="ObjectShortName">b_sel_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/alu_op_check" type="logic">
+      <obj_property name="ElementShortName">alu_op_check</obj_property>
+      <obj_property name="ObjectShortName">alu_op_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/csr_op_check" type="logic">
+      <obj_property name="ElementShortName">csr_op_check</obj_property>
+      <obj_property name="ObjectShortName">csr_op_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/csr_we_check" type="logic">
+      <obj_property name="ElementShortName">csr_we_check</obj_property>
+      <obj_property name="ObjectShortName">csr_we_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_req_check" type="logic">
+      <obj_property name="ElementShortName">mem_req_check</obj_property>
+      <obj_property name="ObjectShortName">mem_req_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_we_check" type="logic">
+      <obj_property name="ElementShortName">mem_we_check</obj_property>
+      <obj_property name="ObjectShortName">mem_we_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mem_size_check" type="logic">
+      <obj_property name="ElementShortName">mem_size_check</obj_property>
+      <obj_property name="ObjectShortName">mem_size_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/gpr_we_check" type="logic">
+      <obj_property name="ElementShortName">gpr_we_check</obj_property>
+      <obj_property name="ObjectShortName">gpr_we_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/wb_sel_check" type="logic">
+      <obj_property name="ElementShortName">wb_sel_check</obj_property>
+      <obj_property name="ObjectShortName">wb_sel_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/branch_check" type="logic">
+      <obj_property name="ElementShortName">branch_check</obj_property>
+      <obj_property name="ObjectShortName">branch_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/jal_check" type="logic">
+      <obj_property name="ElementShortName">jal_check</obj_property>
+      <obj_property name="ObjectShortName">jal_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/jalr_check" type="logic">
+      <obj_property name="ElementShortName">jalr_check</obj_property>
+      <obj_property name="ObjectShortName">jalr_check</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_05_tb_decoder/mret_check" type="logic">
+      <obj_property name="ElementShortName">mret_check</obj_property>
+      <obj_property name="ObjectShortName">mret_check</obj_property>
+   </wvobject>
+</wave_config>

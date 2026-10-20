@@ -1,11 +1,5 @@
 Time resolution is 1 ps
 Test has been started
-sw_i = 4 | OUT = 1 (Expected: 1)
-sw_i = 6 | OUT = 0 (Expected: 0)
-sw_i = 8 | OUT = 1 (Expected: 1)
-sw_i = 0 | OUT = 0 (Expected: 0)
-sw_i = 15 | OUT = 0 (Expected: 0)
-sw_i = 16 | OUT = 1 (Expected: 1)
 
-The test is over.
-$finish called at time : 715 ns : File "C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_04_tb_CYBERcobra.sv" Line 72
+Time: 85 ns Started: 85 ns Scope: /lab_05_tb_decoder File: C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sim_1/new/lab_05_tb_decoder.sv Line:488
+alu_op_o        value is incorrect (00101 instead of 00001), instruction: 000000011111 11111 001 00011 0010011  (     SLLI     )

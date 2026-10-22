@@ -1,7 +1,0 @@
-Running: xsim.dir/lab_01_tb_fulladder_behav/xsimk.exe -simmode gui -wdb lab_01_tb_fulladder_behav.wdb -simrunnum 0 -socket 56980
-Design successfully loaded
-Design Loading Memory Usage: 16148 KB (Peak: 16148 KB)
-Design Loading CPU Usage: 124 ms
-Simulation completed
-Simulation Memory Usage: 16860 KB (Peak: 16860 KB)
-Simulation CPU Usage: 171 ms

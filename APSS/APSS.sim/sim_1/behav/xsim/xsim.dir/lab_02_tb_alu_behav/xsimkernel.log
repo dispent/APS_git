@@ -1,7 +1,0 @@
-Running: xsim.dir/lab_02_tb_alu_behav/xsimk.exe -simmode gui -wdb lab_02_tb_alu_behav.wdb -simrunnum 0 -socket 52672
-Design successfully loaded
-Design Loading Memory Usage: 16388 KB (Peak: 16388 KB)
-Design Loading CPU Usage: 46 ms
-Simulation completed
-Simulation Memory Usage: 18308 KB (Peak: 18308 KB)
-Simulation CPU Usage: 62 ms

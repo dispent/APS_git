@@ -1,25 +1,10 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="26200" HostCore="20" HostMemory="033966247936">
+    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="19672" HostCore="20" HostMemory="033966247936">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="13520" HostCore="20" HostMemory="033966247936">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="17800" HostCore="20" HostMemory="033966247936">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="34468" HostCore="20" HostMemory="033966247936">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="35152" HostCore="20" HostMemory="033966247936">
+    <Process Command="vivado.bat" Owner="User" Host="DESKTOP-UQ8BA2Q" Pid="34720" HostCore="20" HostMemory="033966247936">
     </Process>
 </ProcessHandle>

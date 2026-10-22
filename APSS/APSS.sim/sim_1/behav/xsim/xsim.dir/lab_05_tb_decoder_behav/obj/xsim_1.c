@@ -243,7 +243,7 @@ void sensitize(char *dp)
 
 void simulate(char *dp)
 {
-iki_register_root_pointers(20, 21552, 19,0,0,19824, 17,0,0,18384, -5,0,20208, 18,0,0,18576, -5,0,6976, 3,2, 0, 32,6784, 3,2, 0, 32,7168, 4,0,0,7360, 14,0,0,23472, 26,0,0,22512, 21,0,0,22896, 23,0,0,23280, 25,0,0,23664, 27,0,0,24048, 29,0,0,23088, 24,0,0,22320, 20,0,0,22704, 22,0,0,24240, 30,0,0,23856, 28,0,0) ; 
+iki_register_root_pointers(20, 6976, 3,2, 0, 32,7168, 4,0,0,6784, 3,2, 0, 32,20208, 18,0,0,18384, -5,0,19824, 17,0,0,18576, -5,0,21552, 19,0,0,24048, 29,0,0,22896, 23,0,0,24240, 30,0,0,22704, 22,0,0,22512, 21,0,0,23280, 25,0,0,23472, 26,0,0,22320, 20,0,0,23856, 28,0,0,23664, 27,0,0,23088, 24,0,0,7360, 14,0,0) ; 
 		iki_schedule_processes_at_time_zero(dp, "xsim.dir/lab_05_tb_decoder_behav/xsim.reloc");
 	// Initialize Verilog nets in mixed simulation, for the cases when the value at time 0 should be propagated from the mixed language Vhdl net
 	iki_execute_processes();

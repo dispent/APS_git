@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1791357836">
-  <File Type="REPORTS-TCL" Name="nexys_CYBERcobra_reports.tcl"/>
-  <File Type="RDS-UTIL" Name="CYBERcobra_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="CYBERcobra_utilization_synth.pb"/>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1792565241">
   <File Type="PA-TCL" Name="nexys_CYBERcobra.tcl"/>
+  <File Type="REPORTS-TCL" Name="nexys_CYBERcobra_reports.tcl"/>
   <File Type="RDS-RDS" Name="nexys_CYBERcobra.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="nexys_CYBERcobra_drc_synth.rpt"/>
+  <File Type="RDS-UTIL" Name="nexys_CYBERcobra_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="nexys_CYBERcobra_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="nexys_CYBERcobra.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="nexys_CYBERcobra_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="nexys_CYBERcobra_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/CYBERcobra.sv">
@@ -64,7 +67,14 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/register_file.sv">
+    <File Path="$PSRCDIR/sources_1/new/nexys_adder.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/nexys_alu.sv">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -80,23 +90,34 @@
     </File>
     <File Path="$PSRCDIR/sources_1/new/nexys_rf_riscv.sv">
       <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/nexys_adder.sv">
+    <File Path="$PSRCDIR/sources_1/new/register_file.sv">
       <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/nexys_alu.sv">
+    <File Path="$PSRCDIR/sources_1/new/csr_pkg.sv">
       <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/decoder_pkg.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/decoder.sv">
+      <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Wed Oct  7 10:24:49 2026
+| Date         : Wed Oct 21 09:48:22 2026
 | Host         : DESKTOP-UQ8BA2Q running 64-bit major release  (build 9200)
 | Command      : report_utilization -file nexys_CYBERcobra_utilization_synth.rpt -pb nexys_CYBERcobra_utilization_synth.pb
 | Design       : nexys_CYBERcobra
@@ -31,13 +31,13 @@ Table of Contents
 +----------------------------+------+-------+------------+-----------+-------+
 |          Site Type         | Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*                |  444 |     0 |          0 |     63400 |  0.70 |
-|   LUT as Logic             |  396 |     0 |          0 |     63400 |  0.62 |
+| Slice LUTs*                |  309 |     0 |          0 |     63400 |  0.49 |
+|   LUT as Logic             |  261 |     0 |          0 |     63400 |  0.41 |
 |   LUT as Memory            |   48 |     0 |          0 |     19000 |  0.25 |
 |     LUT as Distributed RAM |   48 |     0 |            |           |       |
 |     LUT as Shift Register  |    0 |     0 |            |           |       |
-| Slice Registers            |   42 |     0 |          0 |    126800 |  0.03 |
-|   Register as Flip Flop    |   42 |     0 |          0 |    126800 |  0.03 |
+| Slice Registers            |   43 |     0 |          0 |    126800 |  0.03 |
+|   Register as Flip Flop    |   43 |     0 |          0 |    126800 |  0.03 |
 |   Register as Latch        |    0 |     0 |          0 |    126800 |  0.00 |
 | F7 Muxes                   |    5 |     0 |          0 |     31700 |  0.02 |
 | F8 Muxes                   |    0 |     0 |          0 |     15850 |  0.00 |
@@ -64,7 +64,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 7     |          Yes |           - |          Set |
 | 11    |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
-| 24    |          Yes |       Reset |            - |
+| 25    |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -153,21 +153,21 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  199 |                 LUT |
-| LUT5     |  112 |                 LUT |
-| LUT4     |   73 |                 LUT |
+| LUT6     |  118 |                 LUT |
+| LUT4     |   84 |                 LUT |
+| LUT3     |   83 |                 LUT |
 | RAMD32   |   68 |  Distributed Memory |
-| LUT3     |   65 |                 LUT |
+| LUT5     |   63 |                 LUT |
 | OBUF     |   32 |                  IO |
-| FDRE     |   24 |        Flop & Latch |
+| FDRE     |   25 |        Flop & Latch |
 | RAMS32   |   20 |  Distributed Memory |
 | IBUF     |   19 |                  IO |
-| LUT2     |   15 |                 LUT |
+| CARRY4   |   15 |          CarryLogic |
+| LUT2     |   14 |                 LUT |
 | FDCE     |   11 |        Flop & Latch |
-| CARRY4   |    8 |          CarryLogic |
 | FDPE     |    7 |        Flop & Latch |
 | MUXF7    |    5 |               MuxFx |
-| LUT1     |    3 |                 LUT |
+| LUT1     |    2 |                 LUT |
 | BUFG     |    2 |               Clock |
 +----------+------+---------------------+
 

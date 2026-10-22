@@ -58,10 +58,6 @@ if {$::dispatch::connected} {
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param checkpoint.writeSynthRtdsInDcp 1
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 5
-set_param synth.incrementalSynthesisCache C:/Users/User/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-5560-DESKTOP-UQ8BA2Q/incrSyn
-set_param xicom.use_bs_reader 1
-set_msg_config -id {Common 17-41} -limit 10000000
 set_msg_config -id {Synth 8-256} -limit 10000
 set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
@@ -88,8 +84,14 @@ read_verilog -library xil_defaultlib -sv {
   C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/fulladder4.sv
   C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/memory_pkg.sv
   C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/instr_mem.sv
-  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/register_file.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/nexys_adder.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/nexys_alu.sv
   C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/nexys_cybercobra.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/nexys_rf_riscv.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/register_file.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/csr_pkg.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/decoder_pkg.sv
+  C:/Users/User/Desktop/APS_1/APS_git/APSS/APSS.srcs/sources_1/new/decoder.sv
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

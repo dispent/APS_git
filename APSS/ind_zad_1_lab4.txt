@@ -1,0 +1,55 @@
+
+
+
+
+
+
+
+reg_file[1] ← sw_i                     
+reg_file[2] ← 1                        
+if (reg_file[0] == reg_file[1])        
+   PC ← PC + 4                         
+reg_file[3] ← reg_file[1] - reg_file[2] 
+reg_file[4] ← reg_file[3] & reg_file[1] 
+if (reg_file[0] != reg_file[4])         
+   PC ← PC + 0                         
+out_o = reg_file[0], PC ← PC + 0       
+out_o = reg_file[2], PC ← PC + 0       
+
+
+
+
+
+
+100005B7  lui x11, 0x10000
+00800093  addi x1, x0, 8
+0015A023  sw x1, 0(x11)        Запись входного числа в ОЗУ по адресу
+0005A083  lw x1, 0(x11)
+00100113  addi x2, x0, 1
+00000513  addi x10, x0, 0
+00100A63  beq x0, x1, 0x14
+402081B3  sub x3, x1, x2
+0011F233  and x4, x3, x1
+00401463  bne x0, x4, 0x08
+00100513  addi x10, x0, 1
+00A5A223  sw x10, 4(x11)
+0000006F  jal x0, 0x00000
+
+100005B7  
+00800093  
+0015A023  
+0005A083 
+00100113 
+00000513
+00100A63  
+402081B3 
+0011F233 
+00401463 
+00100513  
+00A5A223 
+0000006F 
+
+
+
+
+

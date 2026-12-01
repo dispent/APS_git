@@ -47,6 +47,8 @@ typedef enum {
   CH_q,
   CH_i,
   CH_m,
+  CH_y,
+  CH_h,
 
   CH_SPACE
 } Char;
@@ -62,12 +64,10 @@ typedef struct {
   logic dp;
 } Semseg;
 
-module nexys_CYBERcobra(
+module nexys_processor_system(
   input  logic        clk_i,
   input  logic        arstn_i,
-  input  logic [15:0] sw_i,
   input  logic        btnd_i,
-  output logic [15:0] led_o,
   output logic        ca_o,
   output logic        cb_o,
   output logic        cc_o,
@@ -78,8 +78,6 @@ module nexys_CYBERcobra(
   output logic        dp_o,
   output logic [ 7:0] an_o
 );
-
-  logic [31:0] cobra_out;
 
   logic btnd_sync;
   sync sync (
@@ -100,102 +98,70 @@ module nexys_CYBERcobra(
     .O (bufg_clk     )
   );
 
-  CYBERcobra dut (
-    .clk_i (bufg_clk     ),
-    .rst_i (!arstn_i     ),
-    .sw_i  (sw_i         ),
-    .out_o (cobra_out    )
+  processor_system unit(
+    .clk_i (bufg_clk),
+    .rst_i (!arstn_i)
   );
 
   logic [31:0] instr_addr;
   logic [31:0] instr;
-  assign instr_addr = dut.imem.read_addr_i;
-  assign instr      = dut.imem.read_data_o;
+  assign instr_addr = unit.core.instr_addr_o;
+  assign instr = unit.core.instr_i;
 
   import alu_opcodes_pkg::*;
 
-  Instruction_type         instr_type;
-  logic [ALU_OP_WIDTH-1:0] alu_op;
-  logic                    illegal_instr;
-  nexys_CYBERcobra_decoder nexys_CYBERcobra_decoder (
-    .instr_i         (instr        ),
-    .instr_type_o    (instr_type   ),
-    .alu_op_o        (alu_op       ),
-    .illegal_instr_o (illegal_instr)
-  );
+  logic       illegal_instr;
+
+  logic [6:0] opcode;
+  assign      opcode = instr[6:0];
 
   Char op_chars[0:3];
+  import decoder_pkg::*;
   always_comb begin
     op_chars = '{4{CH_SPACE}};
 
-    case (instr_type)
-      INSTR_ALU:
-        case (alu_op)
-          ALU_ADD : op_chars[0:2] = '{CH_A, CH_d, CH_d};
-          ALU_SUB : op_chars[0:2] = '{CH_S, CH_u, CH_b};
-          ALU_XOR : op_chars[0:2] = '{CH_X, CH_o, CH_r};
-          ALU_OR  : op_chars[0:1] = '{CH_o, CH_r};
-          ALU_AND : op_chars[0:2] = '{CH_A, CH_n, CH_d};
-          ALU_SRA : op_chars[0:2] = '{CH_S, CH_r, CH_A};
-          ALU_SRL : op_chars[0:2] = '{CH_S, CH_r, CH_L};
-          ALU_SLL : op_chars[0:2] = '{CH_S, CH_L, CH_L};
-          ALU_LTS : op_chars[0:2] = '{CH_L, CH_t, CH_S};
-          ALU_LTU : op_chars[0:2] = '{CH_L, CH_t, CH_u};
-          ALU_GES : op_chars[0:2] = '{CH_G, CH_E, CH_S};
-          ALU_GEU : op_chars[0:2] = '{CH_G, CH_E, CH_u};
-          ALU_EQ  : op_chars[0:1] = '{CH_E, CH_q};
-          ALU_NE  : op_chars[0:1] = '{CH_n, CH_E};
-          ALU_SLTS: op_chars      = '{CH_S, CH_L, CH_t, CH_S};
-          ALU_SLTU: op_chars      = '{CH_S, CH_L, CH_t, CH_u};
+    case (opcode)
+      {LOAD_OPCODE    , 2'b11}: op_chars      = '{CH_L, CH_o, CH_A, CH_d};
+      {MISC_MEM_OPCODE, 2'b11}: op_chars      = '{CH_m, CH_i, CH_S, CH_c};
+      {OP_IMM_OPCODE  , 2'b11}: op_chars      = '{CH_o, CH_P, CH_i, CH_m};
+      {AUIPC_OPCODE   , 2'b11}: op_chars      = '{CH_A, CH_u, CH_i, CH_P};
+      {STORE_OPCODE   , 2'b11}: op_chars      = '{CH_S, CH_t, CH_o, CH_r};
+      {OP_OPCODE      , 2'b11}: op_chars[0:1] = '{CH_o, CH_P};
+      {LUI_OPCODE     , 2'b11}: op_chars[0:2] = '{CH_L, CH_u, CH_i};
+      {BRANCH_OPCODE  , 2'b11}: op_chars      = '{CH_b, CH_r, CH_c, CH_h};
+      {JALR_OPCODE    , 2'b11}: op_chars      = '{CH_J, CH_A, CH_L, CH_r};
+      {JAL_OPCODE     , 2'b11}: op_chars[0:2] = '{CH_J, CH_A, CH_L};
+      {SYSTEM_OPCODE  , 2'b11}: op_chars[0:2] = '{CH_S, CH_y, CH_S};
 
-          default : ;
-        endcase
-      INSTR_LI  : op_chars[0:1] = '{CH_L, CH_i};
-      INSTR_JUMP: op_chars      = '{CH_J, CH_u, CH_m, CH_P};
-      INSTR_NOP : op_chars[0:2] = '{CH_n, CH_o, CH_P};
-      INSTR_IN  : op_chars[0:1] = '{CH_i, CH_n};
+      default                 : op_chars[0:2] = '{CH_i, CH_L, CH_L};
     endcase
   end
 
   Char all_chars[0:7];
   assign all_chars[0:3] = {
-      Char'(led_o[7:4])     ,
-      Char'(led_o[3:0])     ,
-      Char'(instr_addr[7:4]),
-      Char'(instr_addr[3:0])
+      Char'(instr_addr[15:12]),
+      Char'(instr_addr[11: 8]),
+      Char'(instr_addr[ 7: 4]),
+      Char'(instr_addr[ 3: 0])
   };
-  localparam Char ILL_INSTR_MSG[0:3] = '{CH_i, CH_L, CH_L, CH_SPACE};
-  assign all_chars[4:7] = illegal_instr ? ILL_INSTR_MSG : op_chars;
+  assign all_chars[4:7] = op_chars;
 
-  Semseg all_semsegs[0:7];
-  for (genvar semseg_num = 0; semseg_num < 8; ++semseg_num) begin : CHAR2SEMSEG_GEN
-    char2semseg char2semseg (
-      .char_i   (all_chars  [semseg_num]),
-      .semseg_o (all_semsegs[semseg_num])
-    );
-  end
-
-
-  Semseg all_semsegs_dotted[0:7];
-  assign all_semsegs_dotted[0]   = all_semsegs[0];
-  assign all_semsegs_dotted[2:7] = all_semsegs[2:7];
-  assign all_semsegs_dotted[1].ca = all_semsegs[1].ca;
-  assign all_semsegs_dotted[1].cb = all_semsegs[1].cb;
-  assign all_semsegs_dotted[1].cc = all_semsegs[1].cc;
-  assign all_semsegs_dotted[1].cd = all_semsegs[1].cd;
-  assign all_semsegs_dotted[1].ce = all_semsegs[1].ce;
-  assign all_semsegs_dotted[1].cf = all_semsegs[1].cf;
-  assign all_semsegs_dotted[1].cg = all_semsegs[1].cg;
-  assign all_semsegs_dotted[1].dp = 1'b0;
+  Char current_char;
+  logic [7:0] an;
+  semseg_one2many #(
+    .DATA_T (Char)
+  ) semseg_one2many (
+    .clk100m_i        (clk_i       ),
+    .arstn_i          (arstn_i     ),
+    .all_semsegs_i    (all_chars   ),
+    .current_semseg_o (current_char),
+    .an_o             (an          )
+  );
 
   Semseg current_semseg;
-  logic [7:0] an;
-  semseg_one2many semseg_one2many (
-    .clk100m_i        (clk_i             ),
-    .arstn_i          (arstn_i           ),
-    .all_semsegs_i    (all_semsegs_dotted),
-    .current_semseg_o (current_semseg    ),
-    .an_o             (an                )
+  char2semseg char2semseg (
+    .char_i   (current_char  ),
+    .semseg_o (current_semseg)
   );
 
   assign ca_o = current_semseg.ca;
@@ -209,85 +175,6 @@ module nexys_CYBERcobra(
 
   assign an_o = an;
 
-  assign led_o = cobra_out[15:0];
-
-endmodule
-
-module nexys_CYBERcobra_decoder
-  import alu_opcodes_pkg::*;
-(
-  input  logic [31:0]             instr_i,
-  output Instruction_type         instr_type_o,
-  output logic [ALU_OP_WIDTH-1:0] alu_op_o,
-  output logic                    illegal_instr_o
-);
-
-  logic       j;
-  logic       b;
-  logic [1:0] ws;
-
-  assign j  = instr_i[31];
-  assign b  = instr_i[30];
-  assign ws = instr_i[29:28];
-
-  logic  is_branch_instr;
-  assign is_branch_instr = b;
-
-  always_comb begin
-    instr_type_o    = INSTR_NOP;
-
-    if (j) begin
-      instr_type_o = INSTR_JUMP;
-    end else if (b) begin
-      instr_type_o    = INSTR_ALU;
-    end else begin
-      case (ws)
-        2'd0: instr_type_o    = INSTR_LI;
-        2'd1: instr_type_o    = INSTR_ALU;
-        2'd2: instr_type_o    = INSTR_IN;
-        2'd3: instr_type_o    = INSTR_NOP;
-      endcase
-    end
-  end
-
-  assign alu_op_o        = instr_i[27:23];
-
-  import alu_opcodes_pkg::*;
-
-  typedef enum {
-    ALU_OP_BRANCH,
-    ALU_OP_COMPUTATIONAL,
-    ALU_OP_ILLEGAL
-  } Alu_op_type;
-  Alu_op_type alu_op_type;
-  always_comb begin
-    alu_op_type = ALU_OP_ILLEGAL;
-
-    case (alu_op_o) inside
-      ALU_LTS,
-      ALU_LTU,
-      ALU_GES,
-      ALU_GEU,
-      ALU_EQ ,
-      ALU_NE : alu_op_type = ALU_OP_BRANCH;
-
-      ALU_ADD ,
-      ALU_SUB ,
-      ALU_XOR ,
-      ALU_OR  ,
-      ALU_AND ,
-      ALU_SRA ,
-      ALU_SRL ,
-      ALU_SLL ,
-      ALU_SLTS,
-      ALU_SLTU: alu_op_type = ALU_OP_COMPUTATIONAL;
-
-      default : alu_op_type = ALU_OP_ILLEGAL;
-    endcase
-  end
-
-  assign illegal_instr_o = (instr_type_o == INSTR_ALU) && ((alu_op_type == ALU_OP_ILLEGAL) ||
-      ((alu_op_type == ALU_OP_BRANCH) ^ is_branch_instr));
 endmodule
 
 module char2semseg #(
@@ -332,6 +219,8 @@ module char2semseg #(
       CH_q    : semseg = ~7'h67;
       CH_i    : semseg = ~7'h30;
       CH_m    : semseg = ~7'h77;
+      CH_y    : semseg = ~7'h6E;
+      CH_h    : semseg = ~7'h74;
       default : semseg = BLANK;
     endcase
   end
@@ -348,12 +237,13 @@ module char2semseg #(
 endmodule
 
 module semseg_one2many #(
-  parameter int unsigned SEMSEGS_NUM = 8
+  parameter int unsigned SEMSEGS_NUM = 8,
+  parameter type         DATA_T = logic
 ) (
-  input  Semseg all_semsegs_i[0:SEMSEGS_NUM-1],
+  input  DATA_T all_semsegs_i[0:SEMSEGS_NUM-1],
   input  logic  clk100m_i,
   input  logic  arstn_i,
-  output Semseg current_semseg_o,
+  output DATA_T current_semseg_o,
   output logic [7:0] an_o
 );
   logic  clk_i;
@@ -378,7 +268,7 @@ module semseg_one2many #(
     else if (an_en)    an_ff <= an_next;
   end
 
-  Semseg current_semseg;
+  DATA_T current_semseg;
   always_comb begin
     unique case (1'b0)
       an_ff[0]: current_semseg = all_semsegs_i[7];

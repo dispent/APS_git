@@ -5,13 +5,15 @@ module processor_core (
   input  logic        stall_i,
   input  logic [31:0] instr_i,
   input  logic [31:0] mem_rd_i,
+  input  logic        irq_req_i,
 
   output logic [31:0] instr_addr_o,
   output logic [31:0] mem_addr_o,
   output logic [ 2:0] mem_size_o,
   output logic        mem_req_o,
   output logic        mem_we_o,
-  output logic [31:0] mem_wd_o
+  output logic [31:0] mem_wd_o,
+  output logic        irq_ret_o
 );
 
 

@@ -15,15 +15,15 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
-      <ZoomEndTime time="96.820 ns"></ZoomEndTime>
-      <Cursor1Time time="40.222 ns"></Cursor1Time>
+      <ZoomStartTime time="599.079 ns"></ZoomStartTime>
+      <ZoomEndTime time="643.330 ns"></ZoomEndTime>
+      <Cursor1Time time="588.543 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
-      <NameColumnWidth column_width="110"></NameColumnWidth>
+      <NameColumnWidth column_width="106"></NameColumnWidth>
       <ValueColumnWidth column_width="61"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="90" />
+   <WVObjectSize size="107" />
    <wvobject fp_name="/lab_07_tb_processor_system/clk" type="logic">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
@@ -43,10 +43,6 @@
    <wvobject fp_name="/lab_07_tb_processor_system/DUT/stall_i" type="logic">
       <obj_property name="ElementShortName">stall_i</obj_property>
       <obj_property name="ObjectShortName">stall_i</obj_property>
-   </wvobject>
-   <wvobject fp_name="/lab_07_tb_processor_system/DUT/stall_reg" type="logic">
-      <obj_property name="ElementShortName">stall_reg</obj_property>
-      <obj_property name="ObjectShortName">stall_reg</obj_property>
    </wvobject>
    <wvobject fp_name="/lab_07_tb_processor_system/DUT/instr_addr" type="array">
       <obj_property name="ElementShortName">instr_addr[31:0]</obj_property>
@@ -383,5 +379,77 @@
    <wvobject fp_name="/glbl/GRES_START" type="array">
       <obj_property name="ElementShortName">GRES_START[31:0]</obj_property>
       <obj_property name="ObjectShortName">GRES_START[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/instr_addr" type="array">
+      <obj_property name="ElementShortName">instr_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/instr_data" type="array">
+      <obj_property name="ElementShortName">instr_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/stall_i" type="logic">
+      <obj_property name="ElementShortName">stall_i</obj_property>
+      <obj_property name="ObjectShortName">stall_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_rd" type="array">
+      <obj_property name="ElementShortName">mem_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_wd" type="array">
+      <obj_property name="ElementShortName">mem_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_req" type="logic">
+      <obj_property name="ElementShortName">mem_req</obj_property>
+      <obj_property name="ObjectShortName">mem_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_we" type="logic">
+      <obj_property name="ElementShortName">mem_we</obj_property>
+      <obj_property name="ObjectShortName">mem_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/mem_size" type="array">
+      <obj_property name="ElementShortName">mem_size[2:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_size[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_req" type="logic">
+      <obj_property name="ElementShortName">dmem_req</obj_property>
+      <obj_property name="ObjectShortName">dmem_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_we" type="logic">
+      <obj_property name="ElementShortName">dmem_we</obj_property>
+      <obj_property name="ObjectShortName">dmem_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_be" type="array">
+      <obj_property name="ElementShortName">dmem_be[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_be[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_addr" type="array">
+      <obj_property name="ElementShortName">dmem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_wd" type="array">
+      <obj_property name="ElementShortName">dmem_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_rd" type="array">
+      <obj_property name="ElementShortName">dmem_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_07_tb_processor_system/DUT/dmem_ready" type="logic">
+      <obj_property name="ElementShortName">dmem_ready</obj_property>
+      <obj_property name="ObjectShortName">dmem_ready</obj_property>
    </wvobject>
 </wave_config>

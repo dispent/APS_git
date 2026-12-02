@@ -16,6 +16,9 @@ logic mem_req;
 logic mem_we;
 logic [2:0] mem_size;
 
+logic irq_req; // lr11
+logic irq_ret; // lr11
+
 //со стороны памяти
 logic dmem_req;
 logic dmem_we;
@@ -38,7 +41,9 @@ processor_core core (
     .mem_size_o (mem_size),
     .mem_req_o (mem_req),
     .mem_we_o (mem_we),
-    .mem_wd_o (mem_wd)
+    .mem_wd_o (mem_wd),
+    .irq_req_i (irq_req),  // lr11
+    .irq_ret_o (irq_ret)   // lr11
   );
 
 instr_mem imem (

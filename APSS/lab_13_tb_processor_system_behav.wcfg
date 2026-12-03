@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="lab_13_tb_processor_system_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="alu_opcodes_pkg" />
+            <top_module name="csr_pkg" />
+            <top_module name="decoder_pkg" />
+            <top_module name="glbl" />
+            <top_module name="lab_13_tb_processor_system" />
+            <top_module name="memory_pkg" />
+            <top_module name="peripheral_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,281.482 ns"></ZoomEndTime>
+      <Cursor1Time time="342.222 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="121"></NameColumnWidth>
+      <ValueColumnWidth column_width="66"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/lab_13_tb_processor_system/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/resetn" type="logic">
+      <obj_property name="ElementShortName">resetn</obj_property>
+      <obj_property name="ObjectShortName">resetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/instr_addr" type="array">
+      <obj_property name="ElementShortName">instr_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/stall_i" type="logic">
+      <obj_property name="ElementShortName">stall_i</obj_property>
+      <obj_property name="ObjectShortName">stall_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/dmem_req" type="logic">
+      <obj_property name="ElementShortName">dmem_req</obj_property>
+      <obj_property name="ObjectShortName">dmem_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/dmem_we" type="logic">
+      <obj_property name="ElementShortName">dmem_we</obj_property>
+      <obj_property name="ObjectShortName">dmem_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/dmem_addr" type="array">
+      <obj_property name="ElementShortName">dmem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/dmem_wd" type="array">
+      <obj_property name="ElementShortName">dmem_wd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_wd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/dmem_rd" type="array">
+      <obj_property name="ElementShortName">dmem_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/sw_i" type="array">
+      <obj_property name="ElementShortName">sw_i[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sw_i[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/led_o" type="array">
+      <obj_property name="ElementShortName">led_o[15:0]</obj_property>
+      <obj_property name="ObjectShortName">led_o[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/led_ctrl/led_val" type="array">
+      <obj_property name="ElementShortName">led_val[15:0]</obj_property>
+      <obj_property name="ObjectShortName">led_val[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/led_ctrl/led_mode" type="logic">
+      <obj_property name="ElementShortName">led_mode</obj_property>
+      <obj_property name="ObjectShortName">led_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/core/csr/mie_reg" type="array">
+      <obj_property name="ElementShortName">mie_reg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mie_reg[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/core/csr/mtvec_reg" type="array">
+      <obj_property name="ElementShortName">mtvec_reg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mtvec_reg[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lab_13_tb_processor_system/DUT/core/csr/mcause_reg" type="array">
+      <obj_property name="ElementShortName">mcause_reg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mcause_reg[31:0]</obj_property>
+   </wvobject>
+</wave_config>
